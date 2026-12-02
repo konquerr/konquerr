@@ -9,7 +9,7 @@ I'm a engineering student at McMaster University with interests in Embedded Syst
 *   🌍  I'm based in Hamilton, Ontario
 *   ✉️  You can contact me at [habeeboluwatumininus@gmail.com](mailto:habeeboluwatumininus@gmail.com)
 *   🚀  I'm currently working on [DeepTimer](http://https://github.com/konquerr/DeepTimer)
-*   🧠  I'm currently learning Python & C
+*   🧠  I'm currently learning Python & C++
 *   👥  I'm looking to collaborate on interesting hardware projects.
 *   💬  Ask me about Ultimate Frisbee
 <p align="left">
